@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard Lamborghini Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Police style sport numérique -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <style>
+    * {
+      font-family: 'Orbitron', sans-serif;
+      font-style: italic;
+      color: white;
+    }
+
+    .speed {
+      font-size: 48px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 0 0 10px rgba(255,255,255,0.5);
+      font-style: italic;
+    }
+
+    .gear {
+      font-size: 50px;
+      font-weight: bold;
+      color: white;
+      font-style: italic;
+    }
+
+    .mode, .fuel, .consumption, .time, .date, .temp-ext {
+      font-style: italic;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="dashboard">
+      <div class="panel-container">
+        <!-- Panneau Gauche -->
+        <div class="left-panel">
+          <div class="clock">
+            <div class="time">14:47</div>
+            <div class="date">30.07.2013</div>
+            <div class="temp-ext">35.5°C</div>
+          </div>
+          <div class="gauge fuel-gauge">Amine</div>
+          <div class="gauge engine-temp-gauge">Temp. Acqua</div>
+        </div>
+
+        <!-- Compteur Central -->
+        <div class="center-gauge">
+          <div class="rpm-circle">
+            <!-- Marques RPM -->
+            <div class="speedvaleur">
+              <div class="val val0">0</div>
+              <div class="val val1">1</div>
+              <div class="val val2">2</div>
+              <div class="val val3">3</div>
+              <div class="val val4">4</div>
+              <div class="val val5">5</div>
+              <div class="val val6">6</div>
+              <div class="val val7" >7</div>
+              <div class="val val8" >8</div>
+              <div class="val val9" >9</div>
+            </div>
+
+            <!-- Logo Lamborghini -->
+            <img src="pngwing.com.png" class="logo-rpm" />
+
+            <!-- Cercles décoratifs -->
+            <div class="cercle1">
+              <div class="cercle2"></div>
+            </div>
+
+            <!-- Aiguille centrale -->
+            <div class="needle"><div class="nd"></div></div>
+
+            <!-- Centre gris -->
+            <div class="centre-gris"></div>
+
+            <!-- Étiquettes -->
+            <div class="rpm-label">RPM x1000</div>
+            <div class="gear">n</div>
+            <div class="speed">00<div class="klm">km/h</div></div>
+          </div>
+        </div>
+
+        <!-- Panneau Droit -->
+        <div class="right-panel">
+          <div class="mode">STRADA</div>
+          <div class="fuel">110 km</div>
+          <div class="consumption">Consumo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+   <audio id="engineSound" loop>
+    <source src="https://assets.codepen.io/21542/lamborghini-engine.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
